@@ -219,6 +219,7 @@ Un concetto simile è la "fuga di informazioni".
 | :---: | :---: | :---: | :---: | :---: |
 |[**Md5Hashing**](https://md5hashing.net/)|[**Crack Station**](https://crackstation.net/)|[**Spy Cloud**](https://spycloud.com/)|[**Leak-Lookup**](https://leak-lookup.com/)|[**Isc SANS edu**](https://isc.sans.edu/tools/reversehash.html)|
 |[**Online Hash Crack**](https://www.onlinehashcrack.com/)|[**Iznformationisbeautiful**](https://www.informationisbeautiful.net/visualizations/worlds-biggest-data-breaches-hacks/)|[**Raid Forums**](https://raidforums.com/)|[**Data Bases Today**](https://databases.today/)| [**Hudson Rock**](https://www.hudsonrock.com/threat-intelligence-cybercrime-tools) |
+|[**Dark Radar**](https://investigation.darkradar.com/investigate)| | | | |
 
 **Data breach nel GDPR: cos’è e come fare segnalazione e prevenzione**
 
