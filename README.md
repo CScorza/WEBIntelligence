@@ -192,6 +192,7 @@ La cache del browser è relativamente piccola rispetto ai molti altri tipi di da
 |[**VirusTotal**](https://www.virustotal.com/#%2Fhome%2Fupload)|[**immuniWeb**](https://www.immuniweb.com/radar/)|[**Threat Crowd**](https://www.threatcrowd.org/)|[**Web Cookies**](https://webcookies.org/)|
 | :---: | :---: | :---: | :---: |
 |[**Binary Edge**](https://app.binaryedge.io/)|[**Threat Intelligence Platform**](https://threatintelligenceplatform.com/)|[**Fake Spot**](https://www.fakespot.com/)|[**URLvoid**](https://www.urlvoid.com/)|[**Mx Tool Box**](https://mxtoolbox.com/)|[**Censys**](https://censys.io/)|||
+|[**Scanify**](https://scanify.to/url-scanner)| | | |
 
 # **Web Scaping**
 
